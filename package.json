@@ -1,0 +1,14 @@
+{
+  "name": "consulta-auladigitalchiriqui",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker - Consulta de avance IA Aplicada a la Educación FGLG",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "login": "wrangler login"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
